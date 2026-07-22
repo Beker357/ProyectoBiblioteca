@@ -1,0 +1,61 @@
+CREATE DATABASE IF NOT EXISTS sistema_biblioteca;
+USE sistema_biblioteca;
+
+-- Tabla de Libros
+CREATE TABLE IF NOT EXISTS libros (
+    idLibro INT PRIMARY KEY,
+    titulo VARCHAR(100),
+    autor VARCHAR(100),
+    categoria VARCHAR(50),
+    stock INT
+);
+
+-- Tabla de Usuarios
+CREATE TABLE IF NOT EXISTS usuarios (
+    idUsuario INT PRIMARY KEY,
+    nombre VARCHAR(100),
+    tipoUsuario VARCHAR(50),
+    correo VARCHAR(100),
+    telefono VARCHAR(50),
+    codigo_carrera VARCHAR(100)
+);
+
+-- Tabla de Préstamos
+CREATE TABLE IF NOT EXISTS prestamos (
+    idPrestamo INT AUTO_INCREMENT PRIMARY KEY,
+    idUsuario INT,
+    idLibro INT,
+    fechaPrestamo VARCHAR(50),
+    fechaDevolucion VARCHAR(50),
+    estado VARCHAR(50)
+);CREATE DATABASE IF NOT EXISTS sistema_biblioteca;
+USE sistema_biblioteca;
+
+-- Tabla de Libros
+CREATE TABLE IF NOT EXISTS libros (
+    idLibro INT PRIMARY KEY,
+    titulo VARCHAR(100),
+    autor VARCHAR(100),
+    categoria VARCHAR(50),
+    stock INT
+);
+
+-- Tabla de Usuarios
+CREATE TABLE IF NOT EXISTS usuarios (
+    idUsuario INT PRIMARY KEY,
+    nombre VARCHAR(100),
+    tipoUsuario VARCHAR(50),
+    correo VARCHAR(100),
+    telefono VARCHAR(50),
+    codigo_carrera VARCHAR(100)
+);
+
+-- Tabla de Préstamos
+CREATE TABLE IF NOT EXISTS prestamos (
+    idPrestamo INT AUTO_INCREMENT PRIMARY KEY,
+    idUsuario INT,
+    idLibro INT,
+    fechaPrestamo VARCHAR(50),
+    fechaDevolucion VARCHAR(50),
+    estado VARCHAR(50)
+);
